@@ -23,7 +23,14 @@ Long, unattended Claude Code sessions fail in three boring ways:
 | **Cleanup guard** | `PreToolUse`, `PostToolUse`, `Stop` | Records the **exact PIDs** a session spawns (diffs the process list around each matching command — never blames processes from other sessions) and the temp files it writes. At the end Claude gets **one** nudge to clean up or justify. It never kills or deletes anything itself. |
 
 Python 3 standard library only. No network calls. No telemetry. All state stays in `<project>/.longhaul/`.
-16 automated tests (streamed-chunk de-duplication, half-written lines, 8 parallel hook calls, 60k-message speed test, real server PID detection), and an end-to-end run through `claude -p`.
+18 automated tests (streamed-chunk de-duplication, half-written lines, 8 parallel hook calls, 60k-message speed test, real server PID detection), and an end-to-end run through `claude -p`.
+
+**New in 1.1 — status line:** `LH ██████░░░░ 61% 3.05M/5.00M · ctx 42% · 5h 37% · $4.18` — budget, context, 5-hour limit and cost in one glance.
+
+### Guides (free recipes)
+- [Put a hard token budget on Claude Code](https://hoanghoang290393.github.io/longhaul/guides/claude-code-token-budget-hook.html)
+- [Claude Code forgets after compaction — fix](https://hoanghoang290393.github.io/longhaul/guides/claude-code-forgets-after-compaction.html)
+- [Claude Code leaves dev servers running — fix](https://hoanghoang290393.github.io/longhaul/guides/claude-code-leaves-dev-servers-running.html)
 
 ## Free: Longhaul Lite (the ledger)
 
