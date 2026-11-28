@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://hoanghoang290393.github.io/longhaul/sitemap.xml
+Sitemap: https://longhaul.macappkit.com/sitemap.xml
