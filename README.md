@@ -33,6 +33,8 @@ Python 3 standard library only. No network calls. No telemetry. All state stays 
 - [Put a hard token budget on Claude Code](https://hoanghoang290393.github.io/longhaul/guides/claude-code-token-budget-hook.html)
 - [Claude Code forgets after compaction — fix](https://hoanghoang290393.github.io/longhaul/guides/claude-code-forgets-after-compaction.html)
 - [Claude Code leaves dev servers running — fix](https://hoanghoang290393.github.io/longhaul/guides/claude-code-leaves-dev-servers-running.html)
+- [Claude Code hooks: 6 practical examples](https://hoanghoang290393.github.io/longhaul/guides/claude-code-hooks-examples.html)
+- [Custom status line: context %, rate limit, cost](https://hoanghoang290393.github.io/longhaul/guides/claude-code-custom-status-line.html)
 
 ## Free: Longhaul Lite (the ledger)
 
