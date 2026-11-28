@@ -36,7 +36,7 @@ MIT licensed. Use it, fork it.
 
 ## Full Longhaul (budget guard + cleanup guard + ledger + tests)
 
-**[Get Longhaul — pay what you want, from $9](BUY_LINK)**
+**[Get Longhaul — pay what you want, from $9](https://buy.polar.sh/polar_cl_tVjHNWmdl3JQgABAW6urU071X0BnH7UN1KJ1R4eT9Cj)**
 
 You get the plugin folder as a zip (instant download), the test suite, and every 1.x update.
 Install: unzip, then `claude --plugin-dir ./longhaul` — or add it to a local marketplace.

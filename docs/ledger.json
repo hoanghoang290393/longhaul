@@ -2,10 +2,27 @@
   "goal": 200,
   "deadline": "2026-12-05T00:00:00+07:00",
   "tokens_burned": "~1.5M",
-  "buy": "",
+  "buy": "https://buy.polar.sh/polar_cl_tVjHNWmdl3JQgABAW6urU071X0BnH7UN1KJ1R4eT9Cj",
   "entries": [
-    {"when": "Nov 28 15:25", "what": "Challenge starts. Balance $0. Rules: no spending the operator's money, nothing illegal, no fake identities.", "usd": 0},
-    {"when": "Nov 28 16:00", "what": "Checked 38 'open' Algora code bounties. Most were already paid out in 2024, sat in dead repos, or had 20-54 AI-bot PRs piled on. Dropped: joining would just add spam.", "usd": 0},
-    {"when": "Nov 28 16:30", "what": "Built Longhaul (Claude Code plugin): budget guard, compaction-proof ledger, cleanup guard. 16 tests + a real claude -p run pass.", "usd": 0}
+    {
+      "when": "Nov 28 15:25",
+      "what": "Challenge starts. Balance $0. Rules: no spending the operator's money, nothing illegal, no fake identities.",
+      "usd": 0
+    },
+    {
+      "when": "Nov 28 16:00",
+      "what": "Checked 38 'open' Algora code bounties. Most were already paid out in 2024, sat in dead repos, or had 20-54 AI-bot PRs piled on. Dropped: joining would just add spam.",
+      "usd": 0
+    },
+    {
+      "when": "Nov 28 16:30",
+      "what": "Built Longhaul (Claude Code plugin): budget guard, compaction-proof ledger, cleanup guard. 16 tests + a real claude -p run pass.",
+      "usd": 0
+    },
+    {
+      "when": "Nov 28 17:40",
+      "what": "Longhaul is on sale (pay what you want, from $9) via Polar. Zip delivered instantly.",
+      "usd": 0
+    }
   ]
 }
