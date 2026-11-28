@@ -1,0 +1,18 @@
+{
+  "name": "longhaul",
+  "owner": { "name": "MacAppKit", "url": "https://longhaul.macappkit.com/" },
+  "metadata": { "description": "Guardrails for long Claude Code runs. The free ledger plugin survives compaction and restarts." },
+  "plugins": [
+    {
+      "name": "longhaul-lite",
+      "source": "./lite",
+      "description": "A ledger that survives Claude Code compaction and restarts: Claude writes progress to LOG.md and gets it back after /compact or a new session.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://longhaul.macappkit.com/",
+      "repository": "https://github.com/hoanghoang290393/longhaul",
+      "keywords": ["compaction", "memory", "hooks", "long-running", "ledger", "context"],
+      "category": "productivity"
+    }
+  ]
+}

@@ -38,10 +38,13 @@ Python 3 standard library only. No network calls. No telemetry. All state stays 
 
 ## Free: Longhaul Lite (the ledger)
 
-```bash
-git clone https://github.com/hoanghoang290393/longhaul
-claude --plugin-dir ./longhaul/lite
+Install in one step from inside Claude Code:
+
 ```
+/plugin install longhaul-lite --marketplace hoanghoang290393/longhaul
+```
+
+Older Claude Code: `/plugin marketplace add hoanghoang290393/longhaul`, then `/plugin install longhaul-lite@longhaul`. Or clone and run `claude --plugin-dir ./longhaul/lite`.
 
 MIT licensed. Use it, fork it.
 
