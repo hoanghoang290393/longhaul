@@ -1,0 +1,7 @@
+{
+  "name": "longhaul-lite",
+  "version": "1.0.0",
+  "description": "Free part of Longhaul: a ledger that survives Claude Code compaction and restarts.",
+  "author": { "name": "Longhaul" },
+  "license": "MIT"
+}
