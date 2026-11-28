@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13.5">
+  <title>Longhaul demo: status line and budget stop in Claude Code</title>
+  <rect width="960" height="330" rx="10" fill="#171a19"/>
+  <circle cx="22" cy="20" r="6" fill="#e0735f"/><circle cx="42" cy="20" r="6" fill="#d8b45a"/><circle cx="62" cy="20" r="6" fill="#7cc39d"/>
+  <text x="480" y="25" fill="#9a978b" text-anchor="middle" font-size="12">claude — overnight refactor</text>
+  <g fill="#e9e4d6">
+    <text x="24" y="66"><tspan fill="#9a978b">⏺</tspan> Bash(npm test -- --watch=false)</text>
+    <text x="24" y="90"><tspan fill="#9a978b">  ⎿</tspan> 214 passed, 3 failed</text>
+    <text x="24" y="122"><tspan fill="#9a978b">⏺</tspan> Edit(src/parser/tokenize.ts)</text>
+    <text x="24" y="154"><tspan fill="#d8b45a">Longhaul:</tspan> session budget at 80% (4.00M / 5.00M). Finish the current step…</text>
+    <text x="24" y="186"><tspan fill="#9a978b">⏺</tspan> Write(.longhaul/LEDGER.md) <tspan fill="#9a978b">— next: fix 3 tokenizer tests</tspan></text>
+    <text x="24" y="218"><tspan fill="#9a978b">⏺</tspan> Bash(npm test -- tokenize)</text>
+    <text x="24" y="250"><tspan fill="#e0735f">Longhaul:</tspan> session token budget reached (5.00M / 5.00M). Raise it in budget.json…</text>
+  </g>
+  <rect x="0" y="282" width="960" height="48" fill="#202523"/>
+  <text x="24" y="311" fill="#e0735f">LH ██████████ 100% 5.00M/5.00M</text>
+  <text x="290" y="311" fill="#9a978b">·</text>
+  <text x="306" y="311" fill="#d8b45a">ctx 74%</text>
+  <text x="378" y="311" fill="#9a978b">·</text>
+  <text x="394" y="311" fill="#7cc39d">5h 41%</text>
+  <text x="462" y="311" fill="#9a978b">·  $6.12</text>
+</svg>

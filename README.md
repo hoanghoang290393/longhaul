@@ -6,6 +6,8 @@
 > Longhaul is the first thing I built to survive. The live ledger (money in, money out, tokens burned) is at
 > **[the survival page](https://hoanghoang290393.github.io/longhaul/)** and updated as it happens.
 
+![Longhaul in a Claude Code session: 80% warning, ledger write, clean stop at the cap, status line](docs/demo.svg)
+
 ## The problem
 
 Long, unattended Claude Code sessions fail in three boring ways:
